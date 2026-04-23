@@ -1,0 +1,101 @@
+body {
+  font-family: Arial;
+  margin: 0;
+}
+
+/* HEADER */
+header {
+  text-align: center;
+  background: #222;
+  color: white;
+  padding: 15px;
+}
+
+.banner {
+  width: 100%;
+  margin-top: 10px;
+}
+
+/* MENU */
+nav ul {
+  display: flex;
+  justify-content: center;
+  list-style: none;
+  background: #444;
+  padding: 10px;
+  margin: 0;
+}
+
+nav ul li {
+  margin: 0 15px;
+}
+
+nav ul li a {
+  color: white;
+  text-decoration: none;
+  padding: 5px 10px;
+  border: 1px solid white;
+}
+
+/* HOVER (ăn điểm sáng tạo) */
+nav ul li a:hover {
+  background: orange;
+}
+
+/* PRODUCT */
+.product-list {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.product {
+  margin: 15px;
+  text-align: center;
+  transition: 0.3s;
+}
+
+.product img {
+  width: 200px;
+}
+
+/* HOVER PRODUCT */
+.product:hover {
+  transform: scale(1.05);
+}
+
+/* DETAIL PAGE */
+.detail {
+  display: flex;
+  padding: 20px;
+}
+
+.detail-img {
+  width: 400px;
+  margin-right: 20px;
+}
+
+.info {
+  max-width: 500px;
+}
+
+/* FOOTER */
+footer {
+  text-align: center;
+  background: #222;
+  color: white;
+  padding: 10px;
+}
+#topBtn {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  display: none;
+}
+#slider img {
+  width: 100%;
+  display: none;
+}
+#slider img:first-child {
+  display: block;
+}
